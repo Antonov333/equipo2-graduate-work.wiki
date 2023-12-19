@@ -1,4 +1,4 @@
-## Using Lombok and Mapsctruct together
+## Using Lombok and [Mapstruct](https://mapstruct.org/) together
 
 Mapstruct itself is pretty nice and simple
 
