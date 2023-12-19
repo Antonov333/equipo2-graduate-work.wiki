@@ -1,0 +1,10 @@
+## Using Lombok and Mapsctruct together
+
+Mapstruct itself is pretty nice and simple
+
+The problem to make it works together with Lombok 
+
+There are some link could be useful to solve this
+ 
+https://bootify.io/spring-data/mapstruct-with-maven-and-lombok.html
+
